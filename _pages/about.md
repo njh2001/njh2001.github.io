@@ -39,7 +39,9 @@ Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs
 [**Code**](https://github.com/dexmal/realtime-vla-flash)
 [**Model**]([https://github.com/dexmal/realtime-vla-flash](https://huggingface.co/Dexmal/RealtimeVLA-Flash))
 </div>
+</div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/dm0.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 Dm0: An embodied-native vision-language-action model towards physical ai
